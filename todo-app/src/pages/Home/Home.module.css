@@ -1,0 +1,270 @@
+.homeContainer {
+  padding: 20px 0;
+  min-height: calc(100vh - 200px);
+}
+
+/* Header Styles */
+.headerPaper {
+  padding: 24px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 16px !important;
+  margin-bottom: 20px;
+}
+
+.headerContent {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.headerMain h1 {
+  color: white;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.headerInfo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.weatherChip {
+  background-color: rgba(255, 255, 255, 0.2) !important;
+  color: white !important;
+  border-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+.quoteBox {
+  flex-grow: 1;
+  padding: 8px 12px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  border-left: 3px solid #ffd700;
+}
+
+/* Search & Filters */
+.searchPaper {
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px !important;
+}
+
+.searchContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.searchInput {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.searchInput input {
+  padding: 12px 16px;
+}
+
+.filterControls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.sortSelect,
+.filterSelect,
+.dateInput {
+  min-width: 150px;
+}
+
+.dateInput input {
+  padding: 10px;
+}
+
+/* Quick Actions */
+.quickActionsPaper {
+  padding: 16px;
+  margin-bottom: 20px;
+  border-radius: 12px !important;
+}
+
+.quickActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.quickActionButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.quickActionButton:hover:not(:disabled) {
+  background-color: #1976d2;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(33, 150, 243, 0.3);
+}
+
+.quickActionButton:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.filterButtons {
+  margin-left: auto;
+}
+
+/* Summary Panel */
+.summaryPaper {
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 12px !important;
+}
+
+.summaryContent {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.summaryStats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Floating Button */
+.floatingButton {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+.floatingButton:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
+}
+
+/* Snackbar */
+.snackbar {
+  border-radius: 8px !important;
+}
+
+.undoButton {
+  background: none;
+  border: none;
+  color: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 10px;
+  text-decoration: underline;
+}
+
+/* Clear Filters Button */
+.clearFiltersButton {
+  padding: 10px 20px;
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+  margin-top: 15px;
+}
+
+.clearFiltersButton:hover {
+  background-color: #f57c00;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .homeContainer {
+    padding: 10px 0;
+  }
+  
+  .headerContent {
+    gap: 12px;
+  }
+  
+  .headerMain h1 {
+    font-size: 1.5rem;
+  }
+  
+  .filterControls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .sortSelect,
+  .filterSelect,
+  .dateInput {
+    min-width: 100%;
+  }
+  
+  .quickActions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .filterButtons {
+    margin-left: 0;
+  }
+  
+  .floatingButton {
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+  }
+  
+  .summaryStats {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .headerPaper {
+    padding: 16px;
+  }
+  
+  .searchPaper,
+  .quickActionsPaper,
+  .summaryPaper {
+    padding: 12px;
+  }
+  
+  .quickActionButton {
+    width: 100%;
+    justify-content: center;
+  }
+}
